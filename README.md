@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C5CFF,50:FF4D9D,100:35D6FF&height=220&section=header&text=night&fontSize=72&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Reverse%20Engineer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C5CFF,50:FF4D9D,100:35D6FF&height=220&section=header&text=Ddosslspb&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Developer%20%C2%B7%20Reverse%20Engineer&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
 
 <a href="https://github.com/lsrpboy">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=900&color=7C5CFF&center=true&vCenter=true&width=680&lines=Building+things+that+shouldn%27t+work+%E2%80%94+but+do.;Low-level+%C2%B7+Web+%C2%B7+Systems.;Ship+it+clean+or+don%27t+ship+it." alt="typing" />
@@ -17,7 +17,7 @@
 <br />
 
 ```ts
-const night = {
+const ddosslspb = {
   role:      "Full-Stack Developer",
   focus:     ["systems", "web", "reverse engineering"],
   language:  ["TypeScript", "C++", "C#", "Lua", "Rust"],
@@ -42,35 +42,35 @@ const night = {
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=7C5CFF&icon_color=FF4D9D&text_color=C9D1D9&rank_icon=github" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=7C5CFF&text_color=C9D1D9" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ddosslspb&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0D1117&title_color=7C5CFF&icon_color=FF4D9D&text_color=C9D1D9&rank_icon=github" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ddosslspb&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=7C5CFF&text_color=C9D1D9" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&hide_border=true&background=0D1117&ring=7C5CFF&fire=FF4D9D&currStreakLabel=7C5CFF&sideLabels=C9D1D9&dates=6E7681&currStreakNum=ffffff&sideNums=ffffff" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Ddosslspb&hide_border=true&background=0D1117&ring=7C5CFF&fire=FF4D9D&currStreakLabel=7C5CFF&sideLabels=C9D1D9&dates=6E7681&currStreakNum=ffffff&sideNums=ffffff" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=Ddosslspb&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=6&margin-h=6" width="100%" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0D1117&color=7C5CFF&line=FF4D9D&point=35D6FF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ddosslspb&bg_color=0D1117&color=7C5CFF&line=FF4D9D&point=35D6FF&area=true&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
 
 </div>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" />
-  <img alt="snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ddosslspb/Ddosslspb/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ddosslspb/Ddosslspb/output/github-contribution-grid-snake.svg" />
+  <img alt="snake" src="https://raw.githubusercontent.com/Ddosslspb/Ddosslspb/output/github-contribution-grid-snake.svg" width="100%" />
 </picture>
 
 </div>
